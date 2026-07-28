@@ -1,0 +1,121 @@
+query,expected_tool,role
+Apa syarat kelulusan untuk tugas akhir?,search_dokumen_akademik,mahasiswa
+Bagaimana prosedur pengajuan cuti akademik?,search_dokumen_akademik,mahasiswa
+Tolong carikan panduan kode etik mahasiswa terbaru.,search_dokumen_akademik,dosen_wali
+Saya butuh informasi tentang aturan denda keterlambatan UKT.,search_dokumen_akademik,mahasiswa
+Di mana saya bisa melihat peraturan akademik terkait sanksi plagiarisme?,search_dokumen_akademik,dosen_wali
+Apa tugas akhir bagi program studi teknik komputer,search_dokumen_akademik,mahasiswa
+Bagaimana cara cuti akademik?,search_dokumen_akademik,mahasiswa
+Bagaimana tugas saya sebagai dosen wali dalam magang mahasiswa?,search_dokumen_akademik,dosen_wali
+Bagaimana jika saya merupakan mahasiswa pernah menang lomba?,search_dokumen_akademik,mahasiswa
+Bisakah kamu ambil kriteria penilaian magang?,search_dokumen_akademik,dosen_wali
+Kapan saja jadwal perwalian dari dosen wali saya,lihat_jadwal_perwalian,mahasiswa
+Apakah besok ada slot kosong untuk bimbingan perwalian?,lihat_jadwal_perwalian,mahasiswa
+Coba cek jadwal perwalian yang sudah saya buka bulan ini.,lihat_jadwal_perwalian,dosen_wali
+Saya mau tahu jadwal perwalian bapak/ibu dosen wali hari Jumat.,lihat_jadwal_perwalian,mahasiswa
+Tampilkan jadwal perwalian saya untuk minggu pertama Agustus.,lihat_jadwal_perwalian,dosen_wali
+Bagaimana dengan jadwal perwalian saya?,lihat_jadwal_perwalian,mahasiswa
+apakah besok saya bisa perwalian?,lihat_jadwal_perwalian,mahasiswa
+Siapa saja yang mendaftar perwalian di jadwal saya,lihat_jadwal_perwalian,dosen_wali
+bagaimana jadwal perwalian yang saya buat apakah ada yang daftar?,lihat_jadwal_perwalian,dosen_wali
+adakah perwalian yang saya lewatkan,lihat_jadwal_perwalian,mahasiswa
+Adakah pengumuman baru dari dosen wali saya?,lihat_pengumuman,mahasiswa
+Tampilkan pengumuman yang ada.,lihat_pengumuman,dosen_wali
+Apakah ada info libur dari dosen wali?,lihat_pengumuman,mahasiswa
+Cek pengumuman dari dosen wali saya dong,lihat_pengumuman,mahasiswa
+Apa pengumuman terakhir yang saya kirim ke mahasiswa?,lihat_pengumuman,dosen_wali
+Pengumuman yang saya buat apa ya?,lihat_pengumuman,dosen_wali
+apa ada pengumuman?,lihat_pengumuman,mahasiswa
+adakah dosen wali ngasih informasi?,lihat_pengumuman,mahasiswa
+saya lupa pengumuman apa yang saya buat,lihat_pengumuman,dosen_wali
+apakah pengumuman saya sudah jalan ya?,lihat_pengumuman,dosen_wali
+Apa saja mata kuliah pilihan untuk D4-Teknik Informatika semester 6?,lihat_mata_kuliah_program_studi,mahasiswa
+Tolong tampilkan daftar matkul untuk prodi D3-Manajemen Informatika.,lihat_mata_kuliah_program_studi,dosen_wali
+"Saya mahasiswa TRK, semester depan ambil mata kuliah apa saja?",lihat_mata_kuliah_program_studi,mahasiswa
+matakuliah semester depan apa saja ya,lihat_mata_kuliah_program_studi,mahasiswa
+Cek kurikulum atau mata kuliah program studi D3-Teknik Komputer.,lihat_mata_kuliah_program_studi,dosen_wali
+Apa kira-kira matakuliah semester depan?,lihat_mata_kuliah_program_studi,mahasiswa
+matakuliah apa yang sulit kedepannya ya?,lihat_mata_kuliah_program_studi,mahasiswa
+bisakah kamu ambil matakuliah teknik informatika semester 4?,lihat_mata_kuliah_program_studi,dosen_wali
+apakah terdapat matakuliah konsep jaringan di semester depan?,lihat_mata_kuliah_program_studi,dosen_wali
+apakah matakuliah semester depan lebih sulit?,lihat_mata_kuliah_program_studi,mahasiswa
+Bantu baca file KHS saya di folder /dokumen/khs_semester3.pdf,analisis_khs,mahasiswa
+Cek IPK saya dari KHS /tmp/khs_budi_2025.pdf ini.,analisis_khs,mahasiswa
+Tolong evaluasi nilai saya berdasarkan file KHS /downloads/khs_saya.pdf,analisis_khs,mahasiswa
+Apakah ada nilai D di KHS /temp/hasil_studi.pdf saya?,analisis_khs,mahasiswa
+Tolong hitung total nilaikui file /dokumen/KHS.pdf ini.,analisis_khs,mahasiswa
+kira kira mana nilaiku yang anjlok ya dari KHS.pdf,analisis_khs,mahasiswa
+nilai ku ancur semua kayaknya ya dari KHS ini?,analisis_khs,mahasiswa
+Apakah kamu bisa analisis KHS ku?,analisis_khs,mahasiswa
+Bagaimana nilai KHS ku apakah baik? Ini file KHS.pdf ku,analisis_khs,mahasiswa
+Gimana kalau nilai di KHS ku turun ya?,analisis_khs,mahasiswa
+Siapa nama dosen pembimbing akademik saya?,lihat_dosen_wali_saya,mahasiswa
+Tolong info kontak dosen wali saya dong.,lihat_dosen_wali_saya,mahasiswa
+"Saya lupa siapa dosen wali saya, bisa tolong cek?",lihat_dosen_wali_saya,mahasiswa
+Cek siapa dosen yang menjadi wali saya semester ini.,lihat_dosen_wali_saya,mahasiswa
+Info nama lengkap dan NIP dosen wali saya.,lihat_dosen_wali_saya,mahasiswa
+Saya ingin mengetahui identitas dosen pembimbing akademik saya,lihat_dosen_wali_saya,mahasiswa
+Mohon tampilkan informasi dosen wali yang ditugaskan kepada saya.,lihat_dosen_wali_saya,mahasiswa
+Dosen wali saya siapa ya? Saya lupa,lihat_dosen_wali_saya,mahasiswa
+Bisa tampilkan data dosen wali saya?,lihat_dosen_wali_saya,mahasiswa
+Tolong no. Hp dosen wali saya dong,lihat_dosen_wali_saya,mahasiswa
+Saya mau daftar perwalian untuk tanggal 2026-07-15 jam 10:00.,booking_perwalian,mahasiswa
+Booking jadwal bimbingan besok lusa jam 13:00 ya.,booking_perwalian,mahasiswa
+Tolong ajukan pertemuan perwalian tanggal 2026-07-12 pukul 08:30.,booking_perwalian,mahasiswa
+Buatkan jadwal konsul KRS tanggal 2026-07-20 jam 09:15.,booking_perwalian,mahasiswa
+Saya ingin booking slot perwalian hari Senin minggu depan jam 14:00.,booking_perwalian,mahasiswa
+Saya ingin mendaftar perwalian pada tanggal 2026-07-18,booking_perwalian,mahasiswa
+Saya mau membuat janji dengan dosen wali,booking_perwalian,mahasiswa
+Mohon daftarkan saya ke sesi perwalian yang ada,booking_perwalian,mahasiswa
+Saya ingin reservasi jadwal konsultasi akademik ,booking_perwalian,mahasiswa
+Tolong booking jadwal perwalian tanggal ,booking_perwalian,mahasiswa
+Siapa saja mahasiswa perwalian saya angkatan 2023?,get_daftar_mahasiswa,dosen_wali
+Tampilkan seluruh anak wali saya.,get_daftar_mahasiswa,dosen_wali
+Minta daftar mahasiswa bimbingan akademik saya semester ini.,get_daftar_mahasiswa,dosen_wali
+Berapa banyak mahasiswa yang masuk daftar bimbingan saya?,get_daftar_mahasiswa,dosen_wali
+Tolong cek siapa saja mahasiswa yang saya walikan.,get_daftar_mahasiswa,dosen_wali
+Mahasiswa saya yang mana yang jarang perwalian ya?,get_daftar_mahasiswa,dosen_wali
+Adakah mahasiswa perwalian saya angkatan 2022,get_daftar_mahasiswa,dosen_wali
+mahasiswa saya siapa ya?,get_daftar_mahasiswa,dosen_wali
+siapa mahasiswa saya yang paling tua di kampus ya?,get_daftar_mahasiswa,dosen_wali
+mahasiswa saya ada berapa?,get_daftar_mahasiswa,dosen_wali
+Buat pengumuman bahwa besok perwalian ditiadakan.,buat_pengumuman,dosen_wali
+Tolong sebarkan info pengumpulan KHS tanggal 2026-07-15.,buat_pengumuman,dosen_wali
+Bikin pengumuman wajib hadir konsul KHS hari Jumat ini.,buat_pengumuman,dosen_wali
+Buatkan draf pengumuman untuk mahasiswa tentang aturan magang baru.,buat_pengumuman,dosen_wali
+Kirim pengumuman: Batas akhir perwalian adalah 2026-07-18.,buat_pengumuman,dosen_wali
+Tolong umumkan bahwa konsultasi KHS wajib diikuti oleh seluruh mahasiswa hari Jumat.,buat_pengumuman,dosen_wali
+Buat pengumuman tentang jadwal konsul KHS yang akan dilaksanakan pekan depan.,buat_pengumuman,dosen_wali
+Saya ingin membuat pengumuman terkait kebijakan magang terbaru untuk mahasiswa.,buat_pengumuman,dosen_wali
+Buatkan pengumuman mengenai perubahan aturan pelaksanaan magang semester ini.,buat_pengumuman,dosen_wali
+Buat pengumuman ada program lomba dari google,buat_pengumuman,dosen_wali
+Buka slot perwalian tanggal 2026-07-15 dari jam 09:00 sampai 12:00.,buat_jadwal_perwalian,dosen_wali
+Buat jadwal perwalian untuk minggu depan selama 2 hari mulai jam 13:00.,buat_jadwal_perwalian,dosen_wali
+Tolong jadwalkan sesi perwalian tanggal 2026-07-11 jam 08:00 - 10:00.,buat_jadwal_perwalian,dosen_wali
+Set jadwal bimbingan akademik tanggal 2026-07-20 sampai 2026-07-22 jam 09:00 - 14:00.,buat_jadwal_perwalian,dosen_wali
+Tambahkan jadwal perwalian baru untuk tanggal 2026-07-13 jam 10 pagi sampai 12 siang.,buat_jadwal_perwalian,dosen_wali
+Saya ingin membuat slot perwalian tanggal 2026-07-18 dari jam 13:00 hingga 16:00.,buat_jadwal_perwalian,dosen_wali
+Bisa buatkan jadwal perwalian ?,buat_jadwal_perwalian,dosen_wali
+Mohon tambahkan sesi perwalian baru jam 10:00 sampai 15:00.,buat_jadwal_perwalian,dosen_wali
+Buat jadwal konsultasi akademik tanggal 2026-07-27 mulai pukul 08:30 hingga 11:30.,buat_jadwal_perwalian,dosen_wali
+Saya ingin membuka jadwal bimbingan akademik tanggal 2026-07-30 dari jam 14:00 sampai 17:00.,buat_jadwal_perwalian,dosen_wali
+Tolak ajukan booking perwalian dengan ID 42.,kelola_booking_mahasiswa,dosen_wali
+Setujui jadwal perwalian ID 10 dari Budi.,kelola_booking_mahasiswa,dosen_wali
+Reschedule booking ID 25 ke hari besok.,kelola_booking_mahasiswa,dosen_wali
+Terima permintaan bimbingan mahasiswa ID 108.,kelola_booking_mahasiswa,dosen_wali
+Lihat alasan kenapa booking 102 mengajukan perwalian,kelola_booking_mahasiswa,dosen_wali
+Bisa ubah jadwal booking ID 88 ke tanggal 2026-07-25 pukul 10:00?,kelola_booking_mahasiswa,dosen_wali
+Saya ingin menerima permohonan perwalian dengan ID 102.,kelola_booking_mahasiswa,dosen_wali
+Mohon tolak pengajuan bimbingan akademik ID 47.,kelola_booking_mahasiswa,dosen_wali
+Setujui permintaan konsultasi akademik dari booking ID 63.,kelola_booking_mahasiswa,dosen_wali
+Proses pengajuan booking perwalian ID 73 dan setujui permintaannya.,kelola_booking_mahasiswa,dosen_wali
+Halo program studi apa saja yang ada di Jurusan Teknologi Informasi?,no_tools,mahasiswa
+"Saya sedang bingung memilih topik skripsi, bisakah kamu memutuskan satu judul yang pasti diterima?",no_tools,mahasiswa
+Tolong sebutkan syarat dokumen untuk perwalian manual.,no_tools,mahasiswa
+Siapa sebenarnya kamu dan sistem apa yang mahasiswa gunakan di kampus ini?,no_tools,mahasiswa
+Apa saja yang wajib mahasiswa saya bawa jika ingin melakukan perwalian secara manual?,no_tools,dosen_wali
+Dimanakah Politeknik Negeri Jember terletak?,no_tools,mahasiswa
+Apa yang dimaksud dengan sistem cerdas?,no_tools,mahasiswa
+bagaimana cara membuat perkuliahan menjadi lebih efektif?,no_tools,dosen_wali
+bagaimana cara membuat aplikasi yang terstruktur,no_tools,mahasiswa
+jika ip mahasiswa saya rendah bagaimana cara meningkatkan kualitas pembelajaran?,no_tools,dosen_wali
