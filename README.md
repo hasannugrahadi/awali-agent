@@ -4,10 +4,10 @@ Awali merupakan AI Agent berbasis large language model yang dibuat sebagai asist
 
 **_Pengembangan AI Agent Sebagai Pendamping Tugas Dosen Wali Berbasis Large Language Model Menggunakan Framework LangChain_**
 
-Untuk abstrak dan lebih lengkapnya bisa memencet judul diatas.
+Untuk abstrak dan lebih lengkapnya ada di [sini](https://sipora.polije.ac.id/58819/).
 
 ## Tech Stack:
-- LLM: gpt-oss-20b (Groq & Openrouter sebagai fallback)
+- LLM: gpt-oss-20b (Groq, Openrouter sebagai fallback)
 - Embedding Model: all-indo-e5-small-v4
 - Orchestration: LangChain
 - REST API: FastAPI
@@ -33,12 +33,12 @@ ___
 
 Awali is a large language model-based AI Agent created as an assistant for academic advising between students and academic advisors. This project was developed as an undergraduate thesis for the Applied Bachelor of Informatics Engineering at Politeknik Negeri Jember, titled:
 
-**_Pengembangan AI Agent Sebagai Pendamping Tugas Dosen Wali Berbasis Large Language Model Menggunakan Framework LangChain_**
+**_Development Of A Large Language Model-based AI Agent For Assisting Academic Advisors Using The LangChain Framework_**
 
-For the abstract and further details, you can click on the title above.
+For the abstract and further details, you can click [here](https://sipora.polije.ac.id/58819/).
 
 ## Tech Stack:
-- LLM: gpt-oss-20b (Groq & Openrouter as fallback)
+- LLM: gpt-oss-20b (Groq, Openrouter as fallback)
 - Embedding Model: all-indo-e5-small-v4
 - Orchestration: LangChain
 - REST API: FastAPI
