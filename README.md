@@ -1,6 +1,6 @@
 # Awali
 
-Awali merupakan AI Agent berbasis large language model yang dibuat sebagai asisten dalam perwalian mahasiswa dan dosen wali. Poyek ini dikembangkan sebagai skripsi D4-Teknik Informatika Politeknik Negei Jember dengan judul:
+Awali merupakan AI Agent berbasis large language model yang dibuat sebagai asisten dalam perwalian mahasiswa dan dosen wali. Poyek ini dikembangkan sebagai skripsi D4-Teknik Informatika Politeknik Negeri Jember dengan judul:
 
 **_Pengembangan AI Agent Sebagai Pendamping Tugas Dosen Wali Berbasis Large Language Model Menggunakan Framework LangChain_**
 
@@ -9,6 +9,7 @@ Untuk abstrak dan lebih lengkapnya ada di [sini](https://sipora.polije.ac.id/588
 ## Tech Stack:
 - LLM: gpt-oss-20b (Groq, Openrouter sebagai fallback)
 - Embedding Model: all-indo-e5-small-v4
+- Database: Postgresql 17 dengan pgvector
 - Orchestration: LangChain
 - REST API: FastAPI
 - Presentation: React+Vite
@@ -31,7 +32,7 @@ ___
 
 # Awali
 
-Awali is a large language model-based AI Agent created as an assistant for academic advising between students and academic advisors. This project was developed as an undergraduate thesis for the Applied Bachelor of Informatics Engineering at Politeknik Negeri Jember, titled:
+Awali is a large language model-based AI Agent created as an assistant for academic advising between students and academic advisors. This project was developed as an undergraduate thesis for the Applied Bachelor of Informatics Engineering at Politeknik Negeri Jember (State Polytechnic of Jember), titled:
 
 **_Development Of A Large Language Model-based AI Agent For Assisting Academic Advisors Using The LangChain Framework_**
 
@@ -40,6 +41,7 @@ For the abstract and further details, you can click [here](https://sipora.polije
 ## Tech Stack:
 - LLM: gpt-oss-20b (Groq, Openrouter as fallback)
 - Embedding Model: all-indo-e5-small-v4
+- Database: Postgresql 17 with pgvector
 - Orchestration: LangChain
 - REST API: FastAPI
 - Presentation: React+Vite
